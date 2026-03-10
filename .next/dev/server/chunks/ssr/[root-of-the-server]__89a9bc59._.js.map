@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/kapalotkofi/Desktop/CMP343_FULLSTACK/PROJECT_2/app/page.js"],"sourcesContent":["    \n\n      function Header({ title }) {\n        return <h1>{title ? title : \"Default title\"}</h1>\n      }\n\n      export default function HomePage() {\n        const names = [\"Ada Lovelace\", \"Grace Hopper\", \"Margaret Hamilton\"]\n\n        const [likes, setLikes] = React.useState(0);\n\n        function handleClick() {\n          setLikes(likes + 1);\n        }\n\n        return (\n          <div>\n            <Header title=\"Develop. Preview. Ship.\" />\n            <ul>\n              {names.map((name) => (\n                <li key={name}>{name}</li>\n              ))}\n            </ul>\n\n            <button onClick={handleClick}>Like ({likes})</button>\n          </div>\n        );\n      }"],"names":[],"mappings":";;;;;;AAEM,SAAS,OAAO,EAAE,KAAK,EAAE;IACvB,qBAAO,8OAAC;kBAAI,QAAQ,QAAQ;;;;;;AAC9B;AAEe,SAAS;IACtB,MAAM,QAAQ;QAAC;QAAgB;QAAgB;KAAoB;IAEnE,MAAM,CAAC,OAAO,SAAS,GAAG,MAAM,QAAQ,CAAC;IAEzC,SAAS;QACP,SAAS,QAAQ;IACnB;IAEA,qBACE,8OAAC;;0BACC,8OAAC;gBAAO,OAAM;;;;;;0BACd,8OAAC;0BACE,MAAM,GAAG,CAAC,CAAC,qBACV,8OAAC;kCAAe;uBAAP;;;;;;;;;;0BAIb,8OAAC;gBAAO,SAAS;;oBAAa;oBAAO;oBAAM;;;;;;;;;;;;;AAGjD"}}]
+}
